@@ -27,7 +27,6 @@ const images = [
     alt: 'Zebras on Zebra',
   },
 ];
-];
 
 const gallery = document.querySelector('.gallery');
 
